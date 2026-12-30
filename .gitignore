@@ -1,0 +1,30 @@
+
+# Maven build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+
+# Logs
+*.log
+logs/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local application configuration containing secrets
+application-local.properties
+application-local.yml
+application-secret.properties
+application-secret.yml
+
+# Java compiled files
+*.class
+
+# Temporary files
+*.tmp
